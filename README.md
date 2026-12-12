@@ -1,6 +1,6 @@
 # StarkSkyLight
 
-Swift utilities for read-only WindowServer Space queries, including display Spaces, the focused Space, and window membership.
+Swift library for read-only WindowServer Space queries on macOS.
 
 ## Requirements
 
