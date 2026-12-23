@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="docs/stark-skylight-banner.png" alt="stark-skylight" width="600">
+</p>
+
 # StarkSkyLight
 
 Swift library for read-only WindowServer Space queries on macOS.
